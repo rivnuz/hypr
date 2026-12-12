@@ -88,7 +88,7 @@ hl.bind(altMod .. "+" .. "HOME", hl.dsp.exec_cmd(power_menu))
 hl.bind(
 	"SUPER + Print",
 	hl.dsp.exec_cmd(
-		[[bash -c 'grim "$HOME/Pictures/ScreenShots/$(date +"%a, %d %-m, %y @ %I:%M%p" | sed "s/Thu,/Thurs,/").png"']]
+		[[bash -c 'grim "$HOME/Pictures/SS/$(date +"%a, %d %-m, %y @ %I:%M%p" | sed "s/Thu,/Thurs,/").png"']]
 	)
 )
 
